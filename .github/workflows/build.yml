@@ -18,3 +18,6 @@ jobs:
         with:
           name: yaru-monitor
           path: target/release/yaru-monitor.exe
+runs:
+  using: 'node24'
+  main: 'main.js'
