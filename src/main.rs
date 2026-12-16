@@ -438,7 +438,7 @@ fn main() {
         SetProcessDPIAware();
 
         let screen = GetDC(null_mut());
-        st().dpi = GetDeviceCaps(screen, LOGPIXELSX).max(96);
+        st().dpi = GetDeviceCaps(screen, LOGPIXELSX as i32).max(96);
         ReleaseDC(null_mut(), screen);
 
         let hinst = GetModuleHandleW(null());
