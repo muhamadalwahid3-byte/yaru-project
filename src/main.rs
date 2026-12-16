@@ -238,8 +238,7 @@ unsafe fn card(dc: HDC, x: i32, y: i32, wd: i32, t: &Theme, title: &str, value: 
 unsafe fn draw(dc: HDC, wd: i32, h: i32) {
     let s = st();
     let t = if s.dark { &DARK } else { &LIGHT };
-    SetBkMode(dc, TRANSPARENT);
-
+    SetBkMode(dc, TRANSPARENT as i32);
     rect(dc, 0, 0, wd, h, t.bg);
 
     // Header aubergine
